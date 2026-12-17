@@ -1,0 +1,13 @@
+{
+  "name" : "automation-test_Name",
+  "email" : "automationtest4_",
+  "password" : "12345!3",
+  "firstName" : "Automation_firstName_",
+  "lastName" : "Automation_lastName_",
+  "messages":
+  {
+    "error" : "Your email or password is incorrect!"
+  }
+
+
+}

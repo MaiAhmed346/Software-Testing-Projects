@@ -1,0 +1,37 @@
+{
+  "product1":
+  {
+    "name" : "Men Tshirt",
+    "price" : "Rs. 400",
+    "quantity": "1",
+    "total": "Rs. 400"
+  },
+
+  "product2":
+  {
+    "name" : "Madame Top For Women",
+    "price" : "Rs. 1000",
+    "quantity": "1",
+    "total": "Rs. 1000"
+  },
+  "searchedProduct":
+  {
+    "name" : "Blue Top",
+    "price" : "Rs. 500",
+    "quantity": "1",
+    "total": "Rs. 500"
+  },
+  "review":
+  {
+    "name": "AutomationName",
+    "email": "test@gmail.com",
+    "reviewTxt":"Good job!"
+  },
+
+
+  "message":
+  {
+    "cartAdded": "Your product has been added to cart.",
+    "reviewMessage": "Thank you for your review."
+  }
+}

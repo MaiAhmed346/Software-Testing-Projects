@@ -8,7 +8,7 @@ I am a QA Engineer with **5+ years of experience in Telecom IT**, including over
 
 My professional experience involves validating complex business workflows, investigating system issues, testing integrated systems, and ensuring data accuracy across interconnected platforms.
 
-This repository showcases my practical work in **manual testing, API testing, and test automation**, combining my professional testing background with independently developed QA projects.
+This repository showcases my practical work in **manual testing, API testing, and test automation**, combining my professional testing background with independently developed QA projects. Larger automation projects have their own repositories.
 
 ---
 
@@ -16,7 +16,7 @@ This repository showcases my practical work in **manual testing, API testing, an
 
 ### 🔹 1. AutomationExercise – Web Test Automation
 
-🛠️ **Technologies:** Java, Selenium WebDriver, TestNG, Allure
+🛠️ **Technologies:** Java, Selenium WebDriver, TestNG, REST Assured, Allure, GitHub Actions
 
 An independently developed web test automation framework for the Automation Exercise e-commerce website.
 
@@ -26,7 +26,7 @@ An independently developed web test automation framework for the Automation Exer
 - ▶️ Test execution and organization using TestNG.
 - 📊 Test reporting using Allure.
 
-👉 [View AutomationExercise-Web Project](./AutomationExercise-Web/README.md)
+👉 [View AutomationExercise Project](https://github.com/MaiAhmed346/Automationexercise-selenium-framework)
 
 ---
 
@@ -82,7 +82,7 @@ A testing project focused on validating application functionality and API behavi
 |---|---|
 | 🤖 Test Automation | Selenium WebDriver, Java, Python, TestNG |
 | 🔌 API Testing | Postman |
-| 📊 Test Reporting | Allure |
+| 📊 Test Reporting & CI | Allure, GitHub Actions |
 | 📝 Test Documentation | Microsoft Excel |
 | 🗄️ Database Validation | SQL |
 | 🐞 Defect Tracking | Jira |

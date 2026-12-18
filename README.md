@@ -2,134 +2,120 @@
 
 ## 📌 Overview
 
-This repository showcases my hands-on experience in **Software Testing and Quality Assurance**, built on a strong background in **Telecom System Integration and Production Support (Ericsson)**.
+👋 Welcome to my Software Testing and Quality Assurance portfolio.
 
-My work focuses on validating system behavior, analyzing data flows, and ensuring reliable end-to-end functionality across complex systems. The projects included here reflect both **manual and automation testing practices** applied to real-world scenarios.
+I am a QA Engineer with **5+ years of experience in Telecom IT**, including over **4 years of hands-on experience in software testing, system integration, and quality validation**.
 
----
+My professional experience involves validating complex business workflows, investigating system issues, testing integrated systems, and ensuring data accuracy across interconnected platforms.
 
-## 🎯 Professional Background
-
-I am a **System / Integration Engineer at Ericsson** with 4+ years of experience working on large-scale telecom systems in production environments.
-
-My daily work involves:
-
-* Investigating system issues using logs and data analysis
-* Supporting UAT and validating business requirements
-* Performing root cause analysis (RCA)
-* Ensuring system stability across integrated platforms
-* Collaborating with cross-functional teams (Operations, Development, Business)
-
-This experience naturally aligns with **Quality Assurance**, where understanding system behavior and validating functionality are key.
+This repository showcases my practical work in **manual testing, API testing, and test automation**, combining my professional testing background with independently developed QA projects.
 
 ---
 
-## 📂 Projects Included in this Repository
+## 📂 Projects
 
-### 🔹 1. Genne App Testing Project
+### 🔹 1. AutomationExercise – Web Test Automation
 
-* **Type:** Manual Testing + API Testing
-* **Scope:**
+🛠️ **Technologies:** Java, Selenium WebDriver, TestNG, Allure
 
-  * Functional testing of core features (Login, Register, Profile, etc.)
-  * API test case design and validation
-  * Business flow and data validation
-* **Artifacts:**
+An independently developed web test automation framework for the Automation Exercise e-commerce website.
 
-  * Structured test cases (Excel)
-  * API validation scenarios
-* **Focus:**
+**✨ Highlights:**
+- 🏗️ Framework structure and reusable automation components.
+- 🌐 Web UI interaction and browser automation using Selenium WebDriver.
+- ▶️ Test execution and organization using TestNG.
+- 📊 Test reporting using Allure.
 
-  * Requirement understanding
-  * Functional coverage
-  * Data and system behavior validation
+👉 [View AutomationExercise-Web Project](./AutomationExercise-Web/README.md)
 
 ---
 
-### 🔹 2. E-Commerce (SauceDemo) Manual and Automation Project
+### 🔹 2. E-Commerce – Manual & UI Automation Testing
 
-* **Type:** Manual and Automated Testing
+🛠️ **Technologies:** Excel, Python, Selenium WebDriver
 
-* **Tools:** Python + Selenium WebDriver
+A testing project covering selected e-commerce user workflows through manual test documentation and UI automation.
 
-* **Scope:**
+**✨ Highlights:**
+- 📝 Manual test case design and documentation.
+- 🤖 UI automation using Python and Selenium WebDriver.
+- ✅ Validation of key user interactions and application behavior.
 
-  * Automated end-to-end user scenarios:
-
-    * Login
-    * Add to Cart
-    * Logout
-
-* **Implementation Highlights:**
-
-  * Explicit waits using WebDriverWait
-  * Assertions for validating expected outcomes
-  * Automated screenshot capture for test evidence
-
-* **Focus:**
-
-  * UI automation
-  * Functional validation
-  * Reliable test execution
+👉 [View E-Commerce Project](./E-Commerce/README.md)
 
 ---
 
-## 🧪 Testing Skills Demonstrated
+### 🔹 3. Genne App – Manual & API Testing
 
-* Functional Testing
-* API Testing (Postman-based approach)
-* Test Case Design & Documentation
-* UI Automation (Selenium with Python)
-* Root Cause Analysis (RCA)
-* UAT / SIT Validation
-* Log Analysis in Linux environments
-* System Integration Testing mindset
+🛠️ **Technologies:** Excel, Postman
+
+A testing project focused on validating application functionality and API behavior.
+
+**✨ Highlights:**
+- 📋 Functional test case design.
+- 🔌 API test scenarios and validation using Postman.
+- 🔄 Business workflow and data validation.
+
+👉 [View Genne App Project](./Genne%20App/README.md)
+
+---
+
+## 🎯 Testing Skills
+
+- ✔️ Functional Testing
+- 🔁 Regression Testing
+- 🧩 Integration Testing
+- 🖥️ System Testing
+- 🔗 End-to-End Testing
+- 🔌 API Testing
+- 🤝 SIT / UAT
+- 📝 Test Scenario & Test Case Design
+- 🐞 Defect Investigation and Root Cause Analysis
+- 🗄️ SQL-based Data Validation
+- 🤖 UI Test Automation
 
 ---
 
 ## ⚙️ Tools & Technologies
 
-* Python
-* Selenium WebDriver
-* Postman
-* JIRA
-* Linux (log analysis)
-* Excel (Test Case Design)
-* Git & GitHub
+| Area | Tools |
+|---|---|
+| 🤖 Test Automation | Selenium WebDriver, Java, Python, TestNG |
+| 🔌 API Testing | Postman |
+| 📊 Test Reporting | Allure |
+| 📝 Test Documentation | Microsoft Excel |
+| 🗄️ Database Validation | SQL |
+| 🐞 Defect Tracking | Jira |
+| 🔍 Technical Investigation | Linux, Log Analysis, Bash |
+| 🌿 Version Control | Git, GitHub |
 
 ---
 
-## 📷 Test Evidence
+## 💼 Professional Background
 
-Each project includes screenshots and test artifacts demonstrating:
+My experience in telecom system integration has given me practical exposure to complex enterprise applications and interconnected systems.
 
-* Successful execution of test scenarios
-* Validation of expected system behavior
-* Real-world testing approach
+My testing responsibilities and experience include:
 
----
+- ✅ Validating business requirements and end-to-end workflows.
+- ✅ Performing system integration and acceptance testing.
+- ✅ Investigating defects through log analysis and data validation.
+- ✅ Verifying API interactions and data flows between systems.
+- ✅ Collaborating with technical and business teams during testing and delivery activities.
 
-## 🚀 Future Enhancements
-
-* Implement Pytest framework
-* Apply Page Object Model (POM)
-* Expand API automation coverage
-* Integrate test reporting (HTML reports)
-* Add negative and edge test scenarios
+I am continuously developing my software testing and automation skills through practical projects and hands-on learning.
 
 ---
 
-## 👩‍💻 About Me
+## 🎓 Certifications
 
-I am a System / Integration Engineer with a strong focus on **Software Testing and Quality Assurance**, leveraging my experience in telecom systems to ensure system reliability and quality.
-
-I enjoy analyzing complex systems, identifying issues, and validating end-to-end workflows to deliver stable and efficient solutions.
-
----
-
-## 🔗 Connect With Me
-
-* LinkedIn: www.linkedin.com/in/mai-kamal-a47619156
-* Email: maikamal346@gmail.com
+- 🏅 ISTQB Certified Tester – Foundation Level
+- 🏅 Ericsson Cloud Native Fundamentals
+- 🏅 Ericsson GIAP Assessment Program
 
 ---
+
+## 📫 Connect With Me
+
+- 💼 **LinkedIn:** [Mai Ahmed](https://www.linkedin.com/in/mai-kamal-a47619156)
+- ✉️ **Email:** maikamal346@gmail.com

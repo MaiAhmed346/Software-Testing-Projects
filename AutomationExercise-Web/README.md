@@ -1,135 +1,94 @@
-# 🧪 Software Testing & Quality Assurance Portfolio
+# 🤖 AutomationExercise Web Test Automation
 
 ## 📌 Overview
 
-This repository showcases my hands-on experience in **Software Testing and Quality Assurance**, built on a strong background in **Telecom System Integration and Production Support (Ericsson)**.
-
-My work focuses on validating system behavior, analyzing data flows, and ensuring reliable end-to-end functionality across complex systems. The projects included here reflect both **manual and automation testing practices** applied to real-world scenarios.
+UI test automation framework for the [Automation Exercise](https://automationexercise.com) online shop. It uses **API calls** to create and delete test users, so each test starts from a clean state.
 
 ---
 
-## 🎯 Professional Background
+## 🛠️ Tools & Technologies
 
-I am a **System / Integration Engineer at Ericsson** with 4+ years of experience working on large-scale telecom systems in production environments.
-
-My daily work involves:
-
-* Investigating system issues using logs and data analysis
-* Supporting UAT and validating business requirements
-* Performing root cause analysis (RCA)
-* Ensuring system stability across integrated platforms
-* Collaborating with cross-functional teams (Operations, Development, Business)
-
-This experience naturally aligns with **Quality Assurance**, where understanding system behavior and validating functionality are key.
+| Area | Tools |
+|---|---|
+| ☕ Language & Build | Java, Maven |
+| 🌐 UI Automation | Selenium WebDriver |
+| ▶️ Test Runner | TestNG |
+| 🔌 API Setup | REST Assured |
+| 📊 Reporting | Allure Report |
+| 📜 Logging | Log4j2 |
+| ⚙️ CI | GitHub Actions |
 
 ---
 
-## 📂 Projects Included in this Repository
+## 🧪 What Is Tested
 
-### 🔹 1. Genne App Testing Project
+### 🔹 1. Account
+- ✅ Sign up with a new email
+- ✅ Sign up with an existing email (error message)
+- ✅ Valid and invalid login
 
-* **Type:** Manual Testing + API Testing
-* **Scope:**
+### 🔹 2. Products
+- 🔍 Product search
+- 📄 Product details
+- ⭐ Product review
 
-  * Functional testing of core features (Login, Register, Profile, etc.)
-  * API test case design and validation
-  * Business flow and data validation
-* **Artifacts:**
+### 🔹 3. Cart & Checkout
+- 🛒 Add products and check cart contents
+- 📍 Delivery address at checkout
 
-  * Structured test cases (Excel)
-  * API validation scenarios
-* **Focus:**
-
-  * Requirement understanding
-  * Functional coverage
-  * Data and system behavior validation
-
----
-
-### 🔹 2. E-Commerce (SauceDemo) Manual and Automation Project
-
-* **Type:** Manual and Automated Testing
-
-* **Tools:** Python + Selenium WebDriver
-
-* **Scope:**
-
-  * Automated end-to-end user scenarios:
-
-    * Login
-    * Add to Cart
-    * Logout
-
-* **Implementation Highlights:**
-
-  * Explicit waits using WebDriverWait
-  * Assertions for validating expected outcomes
-  * Automated screenshot capture for test evidence
-
-* **Focus:**
-
-  * UI automation
-  * Functional validation
-  * Reliable test execution
+### 🔹 4. Payment
+- 💳 Payment and order confirmation
 
 ---
 
-## 🧪 Testing Skills Demonstrated
+## 🏗️ Framework Design
 
-* Functional Testing
-* API Testing (Postman-based approach)
-* Test Case Design & Documentation
-* UI Automation (Selenium with Python)
-* Root Cause Analysis (RCA)
-* UAT / SIT Validation
-* Log Analysis in Linux environments
-* System Integration Testing mindset
+1. 📦 **Page Object Model:** each page has its own class
+2. 🗂️ **JSON test data:** no test data inside the code
+3. 🔌 **API setup:** test users are created and deleted through API calls
+4. 📸 **Screenshots:** attached to the report
+5. 🌍 **Browsers:** Chrome, Edge, Firefox and Safari drivers
 
 ---
 
-## ⚙️ Tools & Technologies
+## 📁 Project Structure
 
-* Python
-* Selenium WebDriver
-* Postman
-* JIRA
-* Linux (log analysis)
-* Excel (Test Case Design)
-* Git & GitHub
-
----
-
-## 📷 Test Evidence
-
-Each project includes screenshots and test artifacts demonstrating:
-
-* Successful execution of test scenarios
-* Validation of expected system behavior
-* Real-world testing approach
+```
+AutomationExercise-Web
+├── src/main/java      → pages, drivers, API helpers, utilities
+├── src/test/java      → test classes
+└── src/test/resources → JSON test data
+```
 
 ---
 
-## 🚀 Future Enhancements
+## ▶️ How to Run
 
-* Implement Pytest framework
-* Apply Page Object Model (POM)
-* Expand API automation coverage
-* Integrate test reporting (HTML reports)
-* Add negative and edge test scenarios
+You need a JDK, Maven and a browser.
 
----
+```bash
+cd AutomationExercise-Web
+mvn clean test -DbrowserType="Chrome"
+```
 
-## 👩‍💻 About Me
+💡 Add `-DexecutionType="LocalHeadless"` to run without opening the browser.
 
-I am a System / Integration Engineer with a strong focus on **Software Testing and Quality Assurance**, leveraging my experience in telecom systems to ensure system reliability and quality.
-
-I enjoy analyzing complex systems, identifying issues, and validating end-to-end workflows to deliver stable and efficient solutions.
+📊 The HTML report is saved in `test-outputs/reports/`.
 
 ---
 
-## 🔗 Connect With Me
+## 🚀 Planned
 
-* LinkedIn: www.linkedin.com/in/mai-kamal-a47619156
-* Email: maikamal346@gmail.com
+- [ ] Logout tests
+- [ ] Invoice download tests
+- [ ] Billing address check
+- [ ] Allure screenshot in this README
 
 ---
+
+## 👩‍💻 Author
+
+**Mai Ahmed**, QA Engineer
+
+- 💼 LinkedIn: [Mai Ahmed](https://www.linkedin.com/in/mai-kamal-a47619156)
+- ✉️ Email: maikamal346@gmail.com
